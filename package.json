@@ -1,0 +1,29 @@
+{
+  "name": "sms-voice-amazon-bot",
+  "version": "1.0.0",
+  "description": "SMS + Voice Amazon shopping assistant using TextGrid, Twilio, and Amazon PA-API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "sms",
+    "voice",
+    "amazon",
+    "shopping",
+    "twilio",
+    "textgrid"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "amazon-paapi": "^1.0.7",
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "ioredis": "^5.10.0",
+    "mongoose": "^9.3.0",
+    "openai": "^6.29.0",
+    "twilio": "^5.13.0"
+  }
+}
